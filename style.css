@@ -1,0 +1,39 @@
+:root{
+  --bg:#0f1112;
+  --panel:#121212;
+  --neon:#00ff88;
+  --neon-2:#00cc66;
+  --muted:#9aa;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--neon);font-family:Inter,Arial,Helvetica,sans-serif}
+.app{max-width:720px;margin:0 auto;padding:20px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{margin:0;font-size:1.6rem;text-shadow:0 0 12px var(--neon)}
+.wallet-row{display:flex;align-items:center;gap:10px}
+.addr{font-size:0.85rem;color:var(--muted);max-width:260px;display:inline-block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lead{color:var(--neon-2)}
+.btn{background:transparent;border:2px solid var(--neon);color:var(--neon);padding:8px 14px;border-radius:8px;cursor:pointer;box-shadow:0 0 10px rgba(0,255,136,0.12);transition:all .12s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 22px rgba(0,255,136,0.18);background:var(--neon);color:#050505}
+
+.game-link{display:inline-block;margin-top:20px;text-decoration:none}
+
+.game-area{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:18px}
+#gameCanvas{background:#071012;border:2px solid var(--neon);box-shadow:0 0 30px rgba(0,255,136,0.08);width:90%;max-width:400px;height:auto;display:block}
+.controls-row{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:6px}
+
+/* touch controls */
+.touch-controls{display:none;margin-top:10px}
+.touch-controls .row{display:flex;justify-content:center;gap:8px;margin:6px 0}
+.touch-btn{width:64px;height:44px;border-radius:8px;border:2px solid var(--neon);background:transparent;color:var(--neon);font-size:1.1rem;box-shadow:0 0 10px rgba(0,255,136,0.06)}
+
+/* score */
+.score{margin-top:10px;color:var(--muted)}
+
+/* responsive show touch controls on small screens */
+@media (max-width:520px){
+  .touch-controls{display:block}
+  #gameCanvas{max-width:320px}
+  .touch-btn{width:54px;height:40px}
+}

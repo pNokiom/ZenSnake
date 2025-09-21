@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ZenSnake</title>
+<link rel="stylesheet" href="style.css" />
+<!-- ethers.js UMD (browser-friendly) -->
+<script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+<script src="wallet.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>ZenSnake</h1>
+      <div class="wallet-row">
+        <button id="connectBtn" class="btn">Connect Wallet</button>
+        <span id="walletAddress" class="addr"></span>
+      </div>
+    </header>
+
+    <main>
+      <p class="lead">A tiny snake game that requires a small test ZTC transaction to start.</p>
+      <a class="btn game-link" href="snake.html">Play Snake →</a>
+    </main>
+
+    <footer>
+      <small>ZenChain Testnet only · 0.01 ZTC per game (test token)</small>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ZenSnake - Play</title>
+<link rel="stylesheet" href="style.css" />
+<script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+<script src="wallet.js" defer></script>
+<script src="snake.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>ZenSnake</h1>
+      <div class="wallet-row">
+        <button id="connectBtn" class="btn">Connect Wallet</button>
+        <span id="walletAddress" class="addr"></span>
+      </div>
+    </header>
+
+    <main class="game-area">
+      <canvas id="gameCanvas" width="400" height="400"></canvas>
+      <div class="controls-row">
+        <button id="startBtn" class="btn">Start Game (0.01 ZTC)</button>
+      </div>
+
+      <!-- Mobile touch controls -->
+      <div id="touchControls" class="touch-controls" aria-hidden="true">
+        <div class="row">
+          <button class="touch-btn" data-dir="UP">▲</button>
+        </div>
+        <div class="row">
+          <button class="touch-btn" data-dir="LEFT">◀</button>
+          <button class="touch-btn" data-dir="DOWN">▼</button>
+          <button class="touch-btn" data-dir="RIGHT">▶</button>
+        </div>
+      </div>
+
+      <div id="scoreBox" class="score">Score: <span id="score">0</span></div>
+    </main>
+
+    <footer>
+      <a class="btn" href="index.html">← Back</a>
+      <small>Make sure your wallet is on ZenChain Testnet (Chain ID: 8408)</small>
+    </footer>
+  </div>
+</body>
+</html>
